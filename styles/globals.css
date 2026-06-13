@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+
+html,
+body {
+  overflow: hidden;
+}
+body {
+  background: radial-gradient(
+    circle at center,
+    #0f172a 0%,
+    #020617 60%,
+    #000000 100%
+  );
+}
